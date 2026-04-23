@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist
+build
+
+# Environment variables (DO NOT COMMIT)
+.env
+.env.local
